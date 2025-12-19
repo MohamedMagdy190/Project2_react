@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+* {
+    font-family: "Public Sans", sans-serif;
+}
+
+/* Make Css Vaiables */
+@theme {
+    --color-dark: #201F24;
+    --color-creamy: #F8F4F0;
+    --font-sans: "Public Sans", sans-serif;
+}
+
+/* 
+   Responsive Design Change
+   Width 
+   height : auto
+*/
