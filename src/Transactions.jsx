@@ -1,9 +1,9 @@
 import { FaCaretRight } from 'react-icons/fa';
-import Person1 from "./assets/person1.jpg";
-import Person2 from "./assets/person2.jpg";
+import Person1 from "./assets/Person1.jpg";
+import Person2 from "./assets/Person2.jpg";
 import Logo2 from "./assets/Logo2.jpg";
-import Person9 from "./assets/person9.jpg";
-import logo14 from "./assets/logo14.jpg";
+import Person9 from "./assets/Person9.jpg";
+import Logo14 from "./assets/Logo14.jpg";
 export default function Transactions() {
     const data = [
         {
@@ -39,7 +39,7 @@ export default function Transactions() {
             date: '17 Aug 2024',
             amount: '-$65.00',
             positive: false,
-            image: logo14,
+            image: Logo14,
         },
     ];
 
