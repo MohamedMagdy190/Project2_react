@@ -2,7 +2,7 @@ import { FaCaretRight } from 'react-icons/fa';
 import Person1 from "./assets/person1.jpg";
 import Person2 from "./assets/person2.jpg";
 import Logo2 from "./assets/Logo2.jpg";
-import Person4 from "./assets/person9.jpg";
+import Person9 from "./assets/person9.jpg";
 import logo14 from "./assets/logo14.jpg";
 export default function Transactions() {
     const data = [
@@ -25,7 +25,7 @@ export default function Transactions() {
             date: '18 Aug 2024',
             amount: '-$42.30',
             positive: false,
-            image: Person4,
+            image: Person9,
         },
         {
             name: 'Sun Park',
